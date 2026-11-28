@@ -25,8 +25,8 @@ At `e = 3 n ^ 2 / 20` the inequality needs `s` above about `0.406 n` and fails a
 The rest of the range is left as two hypotheses, each the step restricted to one regime of the
 independence number:
 * `H1`: `2 n / 5 ≤ α(G) < 5 n / 12`. The balanced blow-up of the Petersen graph (`α = 2 n / 5`,
-  `e = 3 n ^ 2 / 20`), one of the two known graphs whose sparsest half has exactly `n ^ 2 / 50`
-  edges, lies in this regime.
+  `e = 3 n ^ 2 / 20`), which like the blow-up of `C_5` attains the bound `n ^ 2 / 50`, lies in this
+  regime.
 * `H2`: `α(G) < 2 n / 5`.
 -/
 
